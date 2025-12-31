@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" />
+  <title>Dexaz Studio | Enterprise Digital Engineering</title>
+  <meta name="description"
+    content="Dexaz Studio: Precision-built digital systems powering global business growth. High-performance software engineering lab." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --accent-primary: #6345D1;
+      --accent-secondary: #E93E94;
+      --ui-text: #334155;
+      /* Professional soft slate */
+      --heading-text: #1E293B;
+      /* Deep professional slate */
+      --pure-white: #FFFFFF;
+    }
+
+    html,
+    body {
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      background-color: var(--pure-white);
+      color: var(--ui-text);
+      font-family: 'Inter', sans-serif;
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::-webkit-scrollbar {
+      display: none;
+    }
+
+    /* CLEAN TYPOGRAPHY */
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      color: var(--heading-text);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    p,
+    span,
+    a,
+    li {
+      color: var(--ui-text);
+      font-weight: 500;
+    }
+
+    /* SOFT UI ELEMENTS - NO BLACK BORDERS */
+    .ui-card {
+      background: var(--pure-white);
+      border: 1px solid #F1F5F9;
+      box-shadow: 0 10px 40px -10px rgba(99, 69, 209, 0.08);
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .ui-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 60px -15px rgba(99, 69, 209, 0.15);
+      border-color: var(--accent-primary);
+    }
+
+    /* MOBILE MENU: CLEAN LIGHT THEME */
+    .mobile-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      background: var(--pure-white);
+      z-index: 2002;
+      transform: translateY(-100%);
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .mobile-overlay.active {
+      transform: translateY(0);
+    }
+
+    .menu-link-item {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.4s ease;
+    }
+
+    .mobile-overlay.active .menu-link-item {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* SECTION REVEALS */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+      /* Set to 1 second as requested */
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* INFINITE SLIDER - PROFESSIONAL ONE-TO-ONE */
+    @keyframes scroll {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    /* Increased speed for more dynamic feel */
+    .slider-track {
+      animation: scroll 20s linear infinite;
+    }
+
+    .dot-bg {
+      background-image: radial-gradient(var(--accent-primary) 1px, transparent 1px);
+      background-size: 40px 40px;
+      opacity: 0.04;
+    }
+  </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.0.0",
+    "react-dom": "https://esm.sh/react-dom@19.0.0",
+    "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+    "react-router-dom": "https://esm.sh/react-router-dom@7.1.0?external=react,react-dom",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
